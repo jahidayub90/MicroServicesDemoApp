@@ -1,0 +1,16 @@
+server:
+  port: 8761
+
+eureka:
+  instance:
+    hostname: localhost
+
+  client:
+    register-with-eureka: false
+    fetch-registry: false
+
+
+
+
+#  register-with-eureka: false -> ye isliye hai ki as a client khud register n ho
+#as a client khud se register n ho
